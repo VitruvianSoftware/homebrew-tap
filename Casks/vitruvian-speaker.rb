@@ -1,8 +1,8 @@
 cask "vitruvian-speaker" do
-  version "1.47.1"
-  sha256 "3d05c8cf3e3ac46273e8bf9b20cc6115acc68bc658b2bed91d9b4097bd25c29e"
+  version "1.47.2"
+  sha256 "10075c31014030be79ee86de8f9ff6e1b199120b68b9650d022c38cf3d235668"
 
-  url "https://github.com/VitruvianSoftware/vitruvian-core/releases/download/vitruvian-speaker-v1.47.1/VitruvianSpeaker-1.47.1-universal.dmg"
+  url "https://github.com/VitruvianSoftware/vitruvian-core/releases/download/vitruvian-speaker-v1.47.2/VitruvianSpeaker-1.47.2-universal.dmg"
   name "Vitruvian Speaker"
   desc "macOS menu bar app for speech notifications and smart speaker announcements"
   homepage "https://github.com/VitruvianSoftware/vitruvian-core/tree/main/apps/desktop/vitruvian-speaker"
