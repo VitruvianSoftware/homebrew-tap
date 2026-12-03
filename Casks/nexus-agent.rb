@@ -1,8 +1,8 @@
 cask "nexus-agent" do
-  version "1.55.0"
-  sha256 "ee565bc2bab36e396aea36c5ccba82078bdfcaf5b91448a6e23a3c5bd3f05ca3"
+  version "1.55.1"
+  sha256 "268a97cb1f57788e36402ddc5631b8124d4cc507210ca76270b409a998f513bd"
 
-  url "https://github.com/VitruvianSoftware/vitruvian-code/releases/download/v1.55.0/VitruvianCode-1.55.0-macos.dmg"
+  url "https://github.com/VitruvianSoftware/vitruvian-code/releases/download/v1.55.1/VitruvianCode-1.55.1-macos.dmg"
   name "Vitruvian Code"
   desc "Advanced multi-provider agent GUI"
   homepage "https://github.com/VitruvianSoftware/vitruvian-code"
