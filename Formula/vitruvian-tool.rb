@@ -2,8 +2,8 @@
 class VitruvianTool < Formula
   desc "Write, check and try tools for Vitruvian Atrium"
   homepage "https://vitruviansoftware.dev/tools/"
-  url "https://github.com/VitruvianSoftware/vitruvian-sdk/releases/download/v1.11.0/vitruvian-sdk-1.11.0.tar.gz"
-  sha256 "64275e50e0a9eb8c2aa1ca48c291b22d23b208533ca90b5f466623334b3ad49a"
+  url "https://github.com/VitruvianSoftware/vitruvian-sdk/releases/download/v1.12.0/vitruvian-sdk-1.12.0.tar.gz"
+  sha256 "f4e20de2aac6969cac12b5f600391187f72dc7d4c0fe85bae1bdd1cf8f9ea42f"
   license "MIT"
 
   depends_on macos: :sonoma
