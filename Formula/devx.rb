@@ -5,21 +5,21 @@
 class Devx < Formula
   desc "Supercharged local dev environment — Podman + Cloudflare Tunnels + Tailscale in one CLI"
   homepage "https://github.com/VitruvianSoftware/vitruvian-devx"
-  version "0.75.2"
+  version "0.75.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/VitruvianSoftware/vitruvian-devx/releases/download/v0.75.2/devx_darwin_amd64.tar.gz"
-      sha256 "04cde5fe1b8b8d658b11f668237508d721cb561c521bc11f8ee5f31d9b65697f"
+      url "https://github.com/VitruvianSoftware/vitruvian-devx/releases/download/v0.75.3/devx_darwin_amd64.tar.gz"
+      sha256 "fbb59b4d20da2791a04253c44be56752cf8ed139b13f95069239c08fdac37fed"
 
       define_method(:install) do
         bin.install "devx"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/VitruvianSoftware/vitruvian-devx/releases/download/v0.75.2/devx_darwin_arm64.tar.gz"
-      sha256 "4923ab1ecf595a88ae23806f61a510044d2cb578d0c8d8ec9b1c047a99b86d1e"
+      url "https://github.com/VitruvianSoftware/vitruvian-devx/releases/download/v0.75.3/devx_darwin_arm64.tar.gz"
+      sha256 "314943cc626267a2720b97d0dcc43c35756065d60ea096fd866a142c871acc83"
 
       define_method(:install) do
         bin.install "devx"
@@ -29,15 +29,15 @@ class Devx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/VitruvianSoftware/vitruvian-devx/releases/download/v0.75.2/devx_linux_amd64.tar.gz"
-      sha256 "83ba995964c4b867bf7201d8620e0677860df4203219bcceb98b0b0ec890fe52"
+      url "https://github.com/VitruvianSoftware/vitruvian-devx/releases/download/v0.75.3/devx_linux_amd64.tar.gz"
+      sha256 "444d04cdec15cd97246394f9ef3739674bda877ab7ca9dca65ab4fc0870643cd"
       define_method(:install) do
         bin.install "devx"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/VitruvianSoftware/vitruvian-devx/releases/download/v0.75.2/devx_linux_arm64.tar.gz"
-      sha256 "1086a8c7fc2977493fec75b7ee0a99c73746dbc0dcd01d67457ad31e70278b3b"
+      url "https://github.com/VitruvianSoftware/vitruvian-devx/releases/download/v0.75.3/devx_linux_arm64.tar.gz"
+      sha256 "4c41fd73a2129faf9eee2ae3917f36075cf3d4821c4fed8d025e2ad680b5be82"
       define_method(:install) do
         bin.install "devx"
       end
