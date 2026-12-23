@@ -1,8 +1,8 @@
 cask "vitruvian-atrium" do
-  version "3.117.0"
-  sha256 "57c941e81cbbf26a141851ad3efc00bcedc1c41756e9e58f326c2204498c6462"
+  version "3.117.1"
+  sha256 "3a75923c1cdf363d5cbeed2fbb29e6db1151a0fea13c1247de725df920d833a3"
 
-  url "https://github.com/VitruvianSoftware/vitruvian-core/releases/download/vitruvian-atrium-v3.117.0/VitruvianAtrium-3.117.0-universal.dmg"
+  url "https://github.com/VitruvianSoftware/vitruvian-core/releases/download/vitruvian-atrium-v3.117.1/VitruvianAtrium-3.117.1-universal.dmg"
   name "Vitruvian Atrium"
   desc "Desktop control hub for Vitruvian Atrium and AI coding sessions"
   homepage "https://github.com/VitruvianSoftware/vitruvian-core/tree/main/apps/desktop/vitruvian-atrium"
